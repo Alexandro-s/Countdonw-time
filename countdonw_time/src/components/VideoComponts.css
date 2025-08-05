@@ -1,0 +1,17 @@
+/* VideoComponts.css */
+.video-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.background-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Corta as bordas do vídeo para preencher a tela */
+  object-position: center; /* Centraliza o foco do vídeo */
+}
